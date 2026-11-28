@@ -188,7 +188,7 @@ my Linux desktop:
 # Requirements
 
 * [node.js](http://nodejs.org/)
-  * Windows: node v12.x or newer
+  * Windows: node v16.x or newer
   * All other platforms: Latest node v10.x or newer
 * An appropriate build environment -- see [node-gyp's documentation](https://github.com/nodejs/node-gyp/blob/main/README.md)
 

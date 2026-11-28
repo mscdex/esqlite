@@ -69,14 +69,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        node-version: [12.x, 14.x, 16.x, 18.x, 20.x, 22.x, 24.x, 26.x]
+        node-version: [16.x, 18.x, 20.x, 22.x, 24.x, 26.x]
     steps:
-      - name: Install VS2019 (node <16.x)
-        if: ${{ contains(fromJSON('["12.x", "14.x"]'), matrix.node-version) }}
-        run: choco install visualstudio2019buildtools
-      - name: Install VS2019 C++ (node<16.x)
-        if: ${{ contains(fromJSON('["12.x", "14.x"]'), matrix.node-version) }}
-        run: choco install visualstudio2019-workload-vctools
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
