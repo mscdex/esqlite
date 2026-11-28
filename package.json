@@ -20,7 +20,7 @@
     "lint:fix": "npm run lint -- --fix"
   },
   "engines": {
-    "node": ">=10.24.1"
+    "node": ">=16.20.2"
   },
   "keywords": [
     "sqlite",
