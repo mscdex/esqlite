@@ -1474,7 +1474,7 @@ NAN_MODULE_INIT(init) {
   Nan::SetPrototypeMethod(tpl, "close", DBHandle::Close);
 
   Local<Function> ctor = Nan::GetFunction(tpl).ToLocalChecked();
-  DBHandle::constructor().Set(Nan::GetCurrentContext()->GetIsolate(), ctor);
+  DBHandle::constructor().Set(Isolate::GetCurrent(), ctor);
 
   Nan::Set(target, Nan::New("DBHandle").ToLocalChecked(), ctor);
 
