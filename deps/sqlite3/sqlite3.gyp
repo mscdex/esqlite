@@ -70,7 +70,7 @@
         'include_dirs': ['.'],
         'defines': [
           # Manually-tracked custom git revision
-          'SQLITE3MC_VERSION_REV=fadf5ae17bdb29a59bf2bb65b13702a4543b9937',
+          'SQLITE3MC_VERSION_REV=1bc3b686f5306cd110d364b253a30c3b0bf80b32',
         ],
       },
     },
